@@ -1,0 +1,85 @@
+/**:
+    ros__parameters:
+        stream_flag : 2
+        stream_type : 3
+        depth_width : 640
+        depth_height : 400
+        color_width : 640
+        color_height : 400
+        ir_width : 640
+        ir_height : 400
+        depth_fps : 30  #深度帧率
+        enable_depth : true 
+        enable_color : true
+        enable_ir : true
+        # enable_virtual_depth: true   # 强制芯片在单流模式下内部生成深度
+        # depth_source: 1              # 1=内部抽稀 0=USB流
+        enable_align : true #深度对齐彩色 
+        enable_pointcloud : false #点云使能开关
+        enable_color_pointcloud : true #点云贴图彩色使能开关 
+        enable_denoise_filter : false
+        enable_denoise : true # 降噪使能开关
+        enable_device_timestamp : true # 时间戳类型    true : 使用图像自带的时间戳    false : 使用ros::Time
+        enable_temperature_compensation : false # 温度补偿使能开关
+        enable_ordered_pointcloud : true #有序点云使能
+        enable_set_depth_Confidence : false #深度置信度使能开关
+        depth_confidence : 3 #深度置信度值 范围：[3-5]
+        depth_current : 15 #激光器电流 范围[8-15] 单位 (*100 ma)
+        enable_depth_ae : true #深度AE使能开关 
+        depth_exposure_time : 33 #深度曝光时间 范围[1-43] 单位( 0.1ms) 此项设置需在AE关闭状态下才可以设置
+        depth_gain : 1 #深度增益 范围[1-4] 此项设置需在AE关闭状态下才可以设置
+        enable_edge_optimization : false #物体边缘优化 
+        enable_hight_fps_mode : false #固件高帧率模式 
+        enable_adjust_ae_gain_range : false #深度AE使能状态下Gain调节功能
+        depth_ae_gain_range_min : 1 #深度AE使能状态下Gain值动态调整范围下限 ：范围[1-4] AE使能状态下调节有效
+        depth_ae_gain_range_max : 4 # 深度AE使能状态下Gain值动态调整范围上限 ：范围[1-4] AE使能状态下调节有效
+        enable_data_monitor : false
+        Optimize_X_Direction : true
+        Optimize_Y_Direction : true
+        Optimize_Precision : true
+
+        base_frame_id : "berxel_base_link"
+        camera_frame_id : "berxel_camera_link"
+        depth_frame_id : "berxel_camera_depth_frame"
+        ir_frame_id : "berxel_camera_ir_frame"
+        color_frame_id : "berxel_camera_color_frame"
+        depth_optical_frame_id : "berxel_camera_depth_optical_frame"
+        ir_optical_frame_id : "berxel_camera_ir_optical_frame"
+        color_optical_frame_id : "berxel_camera_color_optical_frame"
+
+        camera_link_x : 0.008155
+        camera_link_y : 0.0
+        camera_link_z : 0.0152
+        camera_link_roll : 0.0
+        camera_link_pitch : 0.0
+        camera_link_yaw : 0.0
+
+        camera_rgb_frame_x : 0.0
+        camera_rgb_frame_y : -0.006
+        camera_rgb_frame_z : 0.0
+        camera_rgb_frame_roll : 0.0
+        camera_rgb_frame_pitch : 0.0
+        camera_rgb_frame_yaw : 0.0
+
+        camera_depth_frame_x : 0.0
+        camera_depth_frame_y : 0.004
+        camera_depth_frame_z : 0.0
+        camera_depth_frame_roll : 0.0
+        camera_depth_frame_pitch : 0.0
+        camera_depth_frame_yaw : 0.0
+
+        camera_rgb_optical_frame_x : 0.0
+        camera_rgb_optical_frame_y : 0.0
+        camera_rgb_optical_frame_z : 0.0
+        camera_rgb_optical_frame_roll : -0.5
+        camera_rgb_optical_frame_pitch : 0.0
+        camera_rgb_optical_frame_yaw : -0.5
+
+        camera_depth_optical_frame_x : 0.0
+        camera_depth_optical_frame_y : 0.0
+        camera_depth_optical_frame_z : 0.0
+        camera_depth_optical_frame_roll : -0.5
+        camera_depth_optical_frame_pitch : 0.0
+        camera_depth_optical_frame_yaw : -0.5
+
+        # 

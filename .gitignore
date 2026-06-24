@@ -1,0 +1,36 @@
+# ROS2 colcon 构建产物
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.eggs/
+.venv/
+
+# 编译产物
+*.o
+*.so
+*.a
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+
+# 临时文件
+*.swp
+*.swo
+*~
+
+# PDF 文档（体积大，按需添加）
+*.pdf
